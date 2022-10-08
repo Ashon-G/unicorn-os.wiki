@@ -1,0 +1,2 @@
+Welcome to the unicorn-os wiki!
+`[![Deploy static content to Pages](https://github.com/VashonG/unicorn-os/actions/workflows/pages.yml/badge.svg)](https://github.com/VashonG/unicorn-os/actions/workflows/pages.yml)`
